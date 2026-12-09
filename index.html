@@ -44,7 +44,7 @@
 </style></head><body>
 <title>Dancing Zen — Holding</title>
 <meta name="claude:viewport-fit-sides" content="cover">
-<meta name="description" content="Dancing Zen opens 5 January 2027. An intimate gathering space for up to 8 on Adelaide's western beaches, on Kaurna Yerta. Gatherings, rituals, circles. Give three hours, use the space for the whole day.">
+<meta name="description" content="Dancing Zen opens 22 January 2027. An intimate gathering space for up to 8 on Adelaide's western beaches, on Kaurna Yerta. Gatherings, rituals, circles. Give three hours, use the space for the whole day.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600&family=Montserrat:wght@300;400;500&family=Playfair+Display:ital,wght@0,400;1,400&display=swap">
@@ -357,7 +357,7 @@ form.interest{display:grid;gap:1rem}
     <div class="fade"></div>
     <div class="content">
       <div class="inner">
-        <p class="eyebrow">Opening 5 January 2027</p>
+        <p class="eyebrow">Opening 22 January 2027</p>
         <h1 class="hero-h" id="hero-title">A little luxury, <span class="gold">shared generously</span></h1>
         <p class="subline-p">A gathering space for small groups on Adelaide's western beaches.</p>
         <div class="actions">
@@ -368,7 +368,7 @@ form.interest{display:grid;gap:1rem}
   </section>
   <section class="countdown" aria-label="Countdown to opening">
     <div class="wrap">
-      <p class="cd-date"><small>Doors open</small>Tuesday 5 January</p>
+      <p class="cd-date"><small>Doors open</small>Friday 22 January</p>
       <div class="cd" id="cd" aria-live="off">
         <div><b id="cd-d">--</b><span>Days</span></div>
         <div><b id="cd-h">--</b><span>Hours</span></div>
@@ -390,7 +390,7 @@ form.interest{display:grid;gap:1rem}
 
   <section class="section closing" aria-labelledby="closing-title">
     <div class="wrap">
-      <p class="eyebrow">Opening 5 January 2027</p>
+      <p class="eyebrow">Opening 22 January 2027</p>
       <h2 class="h2" id="closing-title">Want to hold something <span class="gold">here?</span></h2>
       <a class="btn btn-gold btn-lg" href="mailto:hello@dancingzen.com" data-link="contact">Get in touch</a>
     </div>
@@ -457,9 +457,9 @@ form.interest{display:grid;gap:1rem}
 const CONTACT_URL = "mailto:hello@dancingzen.com";
 document.querySelectorAll('[data-link="contact"]').forEach(a=>a.href=CONTACT_URL);
 
-/* Countdown to Friday 4 December 2026, 00:00 Adelaide (UTC+10:30) */
+/* Countdown to Friday 22 January 2027, 00:00 Adelaide (ACDT, UTC+10:30) */
 (function(){
-  const launch=Date.UTC(2027,0,4,13,30);
+  const launch=Date.UTC(2027,0,21,13,30);
   const d=document.getElementById('cd-d'),h=document.getElementById('cd-h'),m=document.getElementById('cd-m');
   function tick(){
     let ms=launch-Date.now();
